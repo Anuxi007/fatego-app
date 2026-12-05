@@ -201,6 +201,7 @@
 "Apply Guts (1 time, 3 turns) to a single ally + Gain C. Stars each turn (3 turns) & \"Change field to [Sunlight] status\" (3 turns) for yourself",
 "Apply Guts (1 time, 3 turns) ▲ & Target Focus (1 turn) ▲ & increase NP Gain (3 turns) ▲ & greatly increase C. Star Drop Rate (3 turns) for yourself",
 "Apply Guts (1 time, 3 turns) ▲ & increase Critical Strength (3 turns) ▲ for yourself + Gain C. Stars ▲",
+"Apply Guts (1 time, 3 turns, stackable with other Guts) & Guts with a high activation chance (3 turns, stackable with Guts states other than those with an activation chance ▲) & a state that \"increases NP Strength (5 turns) for all allies ▲ when Guts is activated\" (3 turns) & a state that \"increases Critical Strength (5 turns) for yourself when damaged\" (3 turns) ▲ & Target Focus (3 turns) for yourself",
 "Apply Guts (1 time, 3 turns, stackable with other Guts) & apply Guts (3 turns) with a high activation chance & apply a state that \"increases your NP Strength (5 turns) when Guts is triggered\" & apply Target Focus (3 turns) for yourself",
 "Apply Guts (1 time, 3 turns, stackable with other Guts) & greatly increase DEF (2 times, 3 turns) for yourself",
 "Apply Guts (1 time, 3 turns, stackable with other Guts) & increase Death Resistance (3 turns) & apply a state where \"[Grudge of Vengeance] (10 turns) is applied to yourself when Guts is activated\" (3 turns) for yourself",
