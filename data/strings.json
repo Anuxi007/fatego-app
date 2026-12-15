@@ -497,6 +497,7 @@
 "Apply [Roman] Special Attack ▲ (3 turns) & increase Critical Strength (3 turns) ▲ for all allies",
 "Apply a Guts state (5 times) that only activates when [Death] is applied & a state that \"restores HP for yourself when Guts is activated\" to yourself",
 "Apply a [Calling Card] state where \"Decrease your Charge + Increase NP Gauge for all calling card sender's parties (1 time) after 1 turn\" & decrease Critical Rate (3 turns) to one enemy",
+"Apply a [Living Flame] state that \"decreases DEF (3 turns) & inflicts Burn (3 turns) to a single enemy when damaged\" (3 turns ▲) & increase DEF (3 turns) & Arts Card effectiveness (3 turns) ▲ & NP Gauge ▲ for yourself",
 "Apply a [Living Flame] state that \"decreases DEF (3 turns) and inflicts Burn (3 turns) to a single enemy when damaged\" (3 times, 3 turns) & increase DEF (3 turns) for yourself",
 "Apply a state that \"applies Invincible (1 turn) & Guts (1 time, 5 turns) & HP Recovery per turn (5 turns) & remove Poison, Curse, Burn\" to a single (Female) ally + Apply a state that \"inflicts Death at the end of the turn\" <treated as Buff> for yourself [Demerit]",
 "Apply a state that \"changes Invincible states applied to you into Anti-Enforcement DEF states\" & gain C. Stars each turn & increase NP Gauge each turn for yourself",
